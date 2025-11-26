@@ -1,0 +1,36 @@
+{
+  "name": "university-chatbot-backend",
+  "version": "1.0.0",
+  "description": "Backend for University ChatBOT using RAG",
+  "main": "dist/index.js",
+  "scripts": {
+    "dev": "ts-node-dev --respawn --transpile-only src/index.ts",
+    "build": "tsc",
+    "start": "node dist/index.js"
+  },
+  "keywords": ["rag", "chatbot", "university"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "@google/generative-ai": "^0.21.0",
+    "pdf-parse": "^1.1.1",
+    "faiss-node": "^0.5.0",
+    "multer": "^1.4.5-lts.1",
+    "axios": "^1.6.2",
+    "cheerio": "^1.0.0-rc.12",
+    "pdfkit": "^0.13.0"
+  },
+  "devDependencies": {
+    "@types/express": "^4.17.21",
+    "@types/cors": "^2.8.17",
+    "@types/node": "^20.10.6",
+    "@types/multer": "^1.4.11",
+    "@types/cheerio": "^0.22.35",
+    "typescript": "^5.3.3",
+    "ts-node-dev": "^2.0.0"
+  }
+}
+
